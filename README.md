@@ -36,10 +36,3 @@ From the course repository root, enter the project directory and use the environ
 | Brent crude oil | `projects/brent-volatility` | R 4.5.3, Conda environment and macOS `osx-64` lock | [Setup and commands](projects/brent-volatility/README.md#reproducibility) |
 
 The industrial production runner regenerates its checked-in notebook outputs, figures, and results in place. Run it in a clean checkout if you want to keep your reference outputs handy. The Brent runner writes its executed notebook and regenerated files to its own `build/` directory.
-
-## Original repositories
-
-Each project directory contains a snapshot of the original standalone repository. The original repositories retain their Git history.
-
-- [U.S. Industrial Production Forecasting](https://github.com/Sunny-Leyang/industrial-production-forecasting) · [Imported revision](https://github.com/Sunny-Leyang/industrial-production-forecasting/tree/a2c33dc90a2e3f0bc5cd72590a87dfc45f6893f5)
-- [Brent Crude Oil Volatility Forecasting](https://github.com/Sunny-Leyang/brent-volatility-forecasting) · [Imported revision](https://github.com/Sunny-Leyang/brent-volatility-forecasting/tree/d7a54d1877fc84872fb36e38a5defe51163e870c)
