@@ -1,0 +1,9 @@
+/build/
+.ipynb_checkpoints/
+.Rhistory
+.RData
+.Ruserdata
+Rplots.pdf
+.DS_Store
+__pycache__/
+.venv/

@@ -1,0 +1,5 @@
+* text=auto eol=lf
+data/raw/*.csv -text
+data/brent_missing_audit.csv -text
+*.pdf binary
+*.png binary

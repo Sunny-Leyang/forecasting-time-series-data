@@ -1,0 +1,28 @@
+"section","series","metric","value"
+"Part 2","ARIMA(2,1,2)","ar1",-1.0463030721771951
+"Part 2","ARIMA(2,1,2)","ar2",-0.7571062684912685
+"Part 2","ARIMA(2,1,2)","ma1",1.0870176694716045
+"Part 2","ARIMA(2,1,2)","ma2",0.83337205757432986
+"Part 2","ARIMA(2,1,2)","innovation_variance",0.00075898735063642769
+"Part 4","GARCH(1,1)","omega",8.3353281656074413e-06
+"Part 4","GARCH(1,1)","alpha_1",0.087055089596541652
+"Part 4","GARCH(1,1)","beta_1",0.90443166470096703
+"Part 4","GARCH(1,1)","persistence",0.99148675429750865
+"Part 4","GARCH(1,1)","unconditional_variance",0.00097910109221541219
+"Part 8","Original ARIMA residuals","observations",1261
+"Part 8","Original ARIMA residuals","mean",0.00025774501014798584
+"Part 8","Original ARIMA residuals","standard_deviation",0.027523822054194139
+"Part 8","Original ARIMA residuals","excess_kurtosis",4.4609360625031336
+"Part 8","Standardized residuals","observations",1261
+"Part 8","Standardized residuals","mean",0.010489092256618588
+"Part 8","Standardized residuals","standard_deviation",0.99837407698677494
+"Part 8","Standardized residuals","excess_kurtosis",1.2356959287795606
+"Part 8","Standardized residuals","jarque_bera_statistic",81.663660337841804
+"Part 8","Standardized residuals","jarque_bera_degrees_of_freedom",2
+"Part 8","Standardized residuals","jarque_bera_p_value",1.8491045686530429e-18
+"Part 9","Historical 95% intervals","observations",1261
+"Part 9","Historical 95% intervals","failures",60
+"Part 9","Historical 95% intervals","below_lower",29
+"Part 9","Historical 95% intervals","above_upper",31
+"Part 9","Historical 95% intervals","failure_percent",4.7581284694686756
+"Part 9","Historical 95% intervals","coverage_percent",95.241871530531327
